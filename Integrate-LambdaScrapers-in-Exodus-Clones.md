@@ -32,5 +32,5 @@ at the end of the file.
 [settings.xml](https://github.com/pewkodi/plugin.video.leviticus/blob/master/resources/settings.xml)
 [sources.py](https://github.com/pewkodi/script.module.leviticus/blob/master/lib/resources/lib/modules/sources.py)
 
-4. Once the lambdascrapers is added. You can activate by opening settings of your addon and going to the external scrapers category tab and enable all providers. 
+4. Once the lambdascrapers is added. You can activate by opening settings of your addon and going to the external scrapers category tab[it will be on the top scroll to the right] then choose lambdascrapers -> have the module set to Lambdascrapers then enable all providers. 
 

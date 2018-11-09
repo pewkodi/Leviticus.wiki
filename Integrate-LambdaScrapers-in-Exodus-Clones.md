@@ -9,25 +9,25 @@ at the end of the file.
 
 3. Edit the sources.py file. This is usually in the addons folder under scrips.module.addon then /lib/resources/lib/modules/ look for sources.py and edit.
 
-add the code at around line 34:
+    add the code at around line 34:
 
-`try: import lambdascrapers`
+    `try: import lambdascrapers`
 
-`except: pass`
+    `except: pass`
 
-add code at line 329:
+    add code at line 329:
 
-`#try: sourceDict = [(i[0], i[1], control.setting('provider.' + i[0])) for i in sourceDict]`
+    `#try: sourceDict = [(i[0], i[1], control.setting('provider.' + i[0])) for i in sourceDict]`
 
-`try: sourceDict = [(i[0], i[1], control.addon("script.module.lambdascrapers").getSetting('provider.' + i[0])) for i in sourceDict]`
+    `try: sourceDict = [(i[0], i[1], control.addon("script.module.lambdascrapers").getSetting('provider.' + i[0])) for   i  in sourceDict]`
 
-add code at line 1163:
+    add code at line 1163:
 
-`try: from lambdascrapers import sources`
+    `try: from lambdascrapers import sources`
 
-`except: pass`
+    `except: pass`
 
-The links for examples are here:
+     The links for examples are here:
 [addon.xml](https://github.com/pewkodi/plugin.video.leviticus/blob/master/addon.xml)
 [settings.xml](https://github.com/pewkodi/plugin.video.leviticus/blob/master/resources/settings.xml)
 [sources.py](https://github.com/pewkodi/script.module.leviticus/blob/master/lib/resources/lib/modules/sources.py)
